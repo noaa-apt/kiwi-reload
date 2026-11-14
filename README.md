@@ -1,6 +1,9 @@
 # Kiwi-Reload
 (Kiwi-Reload is now Open Source as of 9/1/2026! 🥳)
 
+>[!IMPORTANT]
+> As of 11/14/2026, Kiwi-Reload is now owned by FP-Systems Company. https://furpri.de/software/kiwireload
+
 **Stream UVB-76 (and other frequencies!) continuously using KiwiSDR without idle timeouts.**
 
 Kiwi-Reload automatically rotates between receivers at set intervals so your stream doesn’t get disconnected.
