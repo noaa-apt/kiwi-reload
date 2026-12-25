@@ -79,3 +79,5 @@ A: That's because in :5001, You need to load ``https://noaa-apt.github.io/kiwi-r
 Q: Reception is really poor, I think my Kiwi-Reload is Broken!
 
 A: Sadly, Reception has nothing to do with Kiwi-Reload. That's a KiwiSDR Problem, If this problem still occurs, try removing it off the list in :5001.
+
+Kiwi-Reload v9 is Expected to be out around Jan1-2027 to Jan29-2027.
